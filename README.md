@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-LanguageTool is an open-source proofreading and grammar checking tool that supports more than 25 languages. The HTTP API enables developers to programmatically check texts for grammar and style issues, list supported languages, and manage personal dictionaries.
+LanguageTool is an open-source proofreading and grammar checking platform that supports over 25 languages, offering both a free web editor and a commercial hosted API. The HTTP API allows developers to programmatically check texts for grammar, style, and spelling issues, retrieve supported language lists, and manage personal dictionaries for custom words. It provides endpoints for checking text, detecting language, and retrieving suggestions, enabling integration into applications, editors, and services to improve writing quality.
 
 **Areas:** Grammar · Language · Proofreading · Spell Check · Style Check · Text Analysis
 
@@ -86,13 +86,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Languagetool Agentic Access](https://apis.io/agentic-access/languagetool/languagetool-agentic-access/)
+- [LanguageTool Agentic Access](https://apis.io/agentic-access/languagetool/languagetool-agentic-access/)
 
 #### JSON Schema (1)
 
 The data models the API reads and writes.
 
 - [LanguageTool Match](https://apis.io/schemas/languagetool/languagetool-match/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Languagetool Context](https://apis.io/jsonld/languagetool/languagetool-context/)
 
 #### Collections (4)
 
@@ -103,35 +109,36 @@ Postman and Open Collection request collections.
 - [LanguageTool HTTP Check Languages API](https://apis.io/collections/languagetool/open-languagetool-languages-api/)
 - [LanguageTool HTTP Check Words API](https://apis.io/collections/languagetool/open-languagetool-words-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [LanguageTool — jsonschema rules](https://apis.io/rules/languagetool/languagetool-jsonschema-spectral-rules/)
+- [LanguageTool API Rules](https://apis.io/rules/languagetool/languagetool-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Languagetool Domain Security](https://apis.io/security/languagetool/languagetool-domain-security/)
+- [LanguageTool Domain Security](https://apis.io/security/languagetool/languagetool-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Languagetool Plans Pricing](https://apis.io/plans/languagetool/languagetool-plans-pricing/)
+- [LanguageTool Plans Pricing](https://apis.io/plans/languagetool/languagetool-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Languagetool Rate Limits](https://apis.io/rate-limits/languagetool/languagetool-rate-limits/)
+- [LanguageTool Rate Limits](https://apis.io/rate-limits/languagetool/languagetool-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Languagetool Finops](https://apis.io/finops/languagetool/languagetool-finops/)
+- [LanguageTool Finops](https://apis.io/finops/languagetool/languagetool-finops/)
 
 ## Where to find this API
 
@@ -139,23 +146,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://languagetool.org)
 - [Documentation](https://languagetool.org/http-api/)
+- [Sign up](https://languagetool.org/register)
+- [Support](https://help.languagetool.org)
 - [Terms of service](https://languagetool.org/legal/terms)
 - [Privacy policy](https://languagetool.org/legal/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 48.2 |
+| Contract quality | 57.8 |
 | Contract governance | 9.8 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 28.9 |
+| Access clarity | 36.2 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 18.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -178,8 +187,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/languagetool/](https://apis.io/providers/languagetool/).
 
